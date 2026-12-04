@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local preview artifacts
+screenshots/
+
+# Freebuff Desktop workspace metadata
+.freebuff/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.dev.vars
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
