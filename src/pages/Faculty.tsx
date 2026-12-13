@@ -22,7 +22,7 @@ export default function Faculty() {
         index="03"
         eyebrow="Our Faculty"
         lines={['A school is', 'its teachers']}
-        lede="One hundred and eight teachers — 28 Post Graduate Teachers, 36 Trained Graduate Teachers and 44 Primary Teachers — led by a senior management team whose names and roles are published by the school."
+        lede="108 teachers — 28 PGT, 36 TGT and 44 PRT — led by the senior management team."
         image={campusImages.grounds}
         imageAlt="Mayoor School students on the field"
         imagePosition="center 40%"
@@ -42,12 +42,7 @@ export default function Faculty() {
             index="01"
             eyebrow="Leadership"
             title="The senior management team"
-            aside={
-              <p className="lede">
-                Names, roles and qualifications below are reproduced from the school&rsquo;s
-                published senior management and disclosure pages.
-              </p>
-            }
+            aside={<p className="lede">Names and roles as published by the school.</p>}
           />
 
           <div className="leadership__grid">
@@ -69,8 +64,7 @@ export default function Faculty() {
 
           <Reveal delay={0.1}>
             <p className="leadership__note">
-              Portraits of individual staff members are not reproduced on this site. The school
-              publishes its own staff directory at{' '}
+              Portraits are not reproduced here. The school publishes its staff directory at{' '}
               <a href="https://www.mayoorschool.org/Meet_our_Staff.aspx" target="_blank" rel="noreferrer noopener">
                 mayoorschool.org
               </a>
@@ -87,13 +81,7 @@ export default function Faculty() {
             index="02"
             eyebrow="Departments"
             title="Taught by specialists"
-            aside={
-              <p className="lede">
-                Mayoor&rsquo;s teaching body is organised into subject departments, each led within
-                the school&rsquo;s academic structure. The subjects below reflect the school&rsquo;s
-                published curriculum.
-              </p>
-            }
+            aside={<p className="lede">Teaching is organised into subject departments.</p>}
           />
 
           <ul className="departments__grid">
@@ -110,9 +98,8 @@ export default function Faculty() {
           <Reveal delay={0.1}>
             <div className="departments__foot">
               <p>
-                Individual faculty members are not listed by name here, because the school does not
-                publish a complete teaching register. Current staff can be reached through the school
-                office.
+                The school does not publish a complete teaching register. Reach current staff through
+                the school office.
               </p>
               <a
                 className="link-underline"
@@ -142,15 +129,8 @@ export default function Faculty() {
           </Reveal>
           <Reveal delay={0.1} className="teaching__body">
             <p className="body-copy">
-              The school reports a faculty of 108 teachers across its senior secondary, secondary
-              and primary sections. Its stated mission includes the professional development of
-              teaching staff, and its published programme notes describe subject specialists
-              carrying the sciences, humanities, languages, commerce and the arts.
-            </p>
-            <p className="body-copy">
-              Long service is common at Mayoor. The school began with seven teachers in 1980; the
-              community it describes today numbers more than ninety, teaching a student body of over
-              two thousand.
+              108 teachers across the senior secondary, secondary and primary sections, with subject
+              specialists in the sciences, humanities, languages, commerce and the arts.
             </p>
             <div className="teaching__actions">
               <Link to="/academics" className="link-underline">

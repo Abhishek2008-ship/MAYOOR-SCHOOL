@@ -3,6 +3,7 @@ import { FacilityList } from '../components/FacilityList';
 import { Icon } from '../components/Icon';
 import { ImageGallery } from '../components/ImageGallery';
 import { Marquee } from '../components/Marquee';
+import { MaskImage } from '../components/Motion';
 import { Arch, YearSeal } from '../components/Ornaments';
 import { PageHeader } from '../components/PageHeader';
 import { Reveal } from '../components/Reveal';
@@ -12,18 +13,14 @@ import { TiltCard } from '../components/TiltCard';
 import { activities, campusImages, houses } from '../data/school';
 
 const sport = [
-  { name: 'Cricket', detail: 'A turf pitch on the historic Waddington Grounds' },
-  { name: 'Football & hockey', detail: 'Grass fields, formerly the best at Mayo College' },
+  { name: 'Cricket', detail: 'A turf pitch on the Waddington Grounds' },
+  { name: 'Football & hockey', detail: 'Grass fields' },
   { name: 'Basketball', detail: 'Two flood-lit courts' },
   { name: 'Tennis', detail: 'Two clay courts' },
   { name: 'Swimming', detail: 'A swimming complex on campus' },
   { name: 'Shooting', detail: 'A dedicated shooting range' },
   { name: 'Climbing', detail: 'A climbing wall' },
   { name: 'Skating', detail: 'A skating arena' },
-  { name: 'Table tennis', detail: 'Indoor table-tennis facility' },
-  { name: 'Athletics', detail: 'Track and field on the school grounds' },
-  { name: 'Pavilions', detail: 'The Mayoor and Sports pavilions' },
-  { name: 'Curriculum sport', detail: 'Swimming, athletics, basketball, softball, handball, football, hockey, cricket, tennis and kho-kho' },
 ];
 
 const campusStats: Array<{ figure: string; unit?: string; label: string }> = [
@@ -40,7 +37,7 @@ export default function CampusLife() {
         index="01"
         eyebrow="Campus Life"
         lines={['A campus made', 'for the whole day']}
-        lede="Stone buildings, a great lawn and the ridge of Madar Hill behind them. Mayoor's campus is planned as one walkable whole — classrooms, laboratories, library, studios, fields and the amphitheatre that gathers the school."
+        lede="Stone buildings, a great lawn and Madar Hill behind them — on one walkable campus."
         image={campusImages.building}
         imageAlt="Mayoor School's academic buildings across the playing field"
         imagePosition="60% center"
@@ -71,39 +68,31 @@ export default function CampusLife() {
               </Reveal>
               <Reveal delay={0.1}>
                 <p className="campus-intro__lede">
-                  The school stands on the historic Waddington Grounds, at one time among the best
-                  football grounds of Mayo College, and today counted among the best turf wickets in
-                  Rajasthan.
-                </p>
-              </Reveal>
-              <Reveal delay={0.16}>
-                <p className="body-copy campus-intro__body">
-                  Mayoor occupies a site of 68,228 square metres, including staff residences, on the
-                  Mayo College campus along Ranade Marg — just opposite Mayo College itself. The
-                  buildings are grouped into academic and administrative blocks, a science and CIE
-                  block, studios for art and music, an infirmary and the halls and stages that hold
-                  the school's assemblies and performances.
+                  The school stands on the historic Waddington Grounds, once among Mayo
+                  College&rsquo;s finest football fields.
                 </p>
               </Reveal>
             </div>
 
-            <Reveal className="campus-intro__media" delay={0.1}>
-              <div className="campus-intro__frame">
-                <img
-                  src={campusImages.hero}
-                  alt="Aerial view of Mayoor School's campus with the Aravalli hills and Madar Hill behind"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span className="campus-intro__frame-label">
-                  <span className="label">The campus</span>
-                  From the south-east, with Madar Hill beyond
-                </span>
-              </div>
+            <div className="campus-intro__media">
+              <MaskImage delay={0.08}>
+                <div className="campus-intro__frame">
+                  <img
+                    src={campusImages.hero}
+                    alt="Aerial view of Mayoor School's campus with the Aravalli hills and Madar Hill behind"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className="campus-intro__frame-label">
+                    <span className="label">The campus</span>
+                    From the south-east, with Madar Hill beyond
+                  </span>
+                </div>
+              </MaskImage>
               <div className="campus-intro__seal">
                 <YearSeal />
               </div>
-            </Reveal>
+            </div>
           </div>
 
           <div className="facts campus-intro__facts">
@@ -127,16 +116,11 @@ export default function CampusLife() {
             index="02"
             eyebrow="Facilities"
             title="Rooms built for the work"
-            aside={
-              <p className="lede">
-                Every facility below is listed by the school itself — the science block, the library,
-                the art and music schools, the halls and the fields.
-              </p>
-            }
+            aside={<p className="lede">The science block, library, studios, halls and fields.</p>}
           />
 
           <div className="facilities-section__body">
-            <Reveal className="facilities-section__media">
+            <MaskImage className="facilities-section__media" delay={0.05}>
               <TiltCard className="facilities-section__frame" max={5}>
                 <img
                   src={campusImages.building}
@@ -148,7 +132,7 @@ export default function CampusLife() {
                   The academic blocks and hall, seen from the field
                 </span>
               </TiltCard>
-            </Reveal>
+            </MaskImage>
 
             <div className="facilities-section__list">
               <FacilityList />
@@ -166,9 +150,8 @@ export default function CampusLife() {
             title="Somewhere to play, every afternoon"
             aside={
               <p className="lede">
-                Diversified sport has been a hallmark of the institution since its founding. The
-                grounds carry cricket, football, hockey, basketball, tennis, swimming, shooting,
-                climbing and skating.
+                Cricket, football, hockey, basketball, tennis, swimming, shooting, climbing and
+                skating.
               </p>
             }
           />
@@ -183,7 +166,7 @@ export default function CampusLife() {
             ))}
           </div>
 
-          <Reveal className="sport__figure" delay={0.1}>
+          <MaskImage className="sport__figure" delay={0.1}>
             <figure>
               <div className="sport__image">
                 <img
@@ -195,10 +178,10 @@ export default function CampusLife() {
               </div>
               <figcaption>
                 <span className="label">Annual Sports Day</span>
-                Houses on parade — Chittorgarh, Ranthambore, Mehrangarh and Kumbhalgarh.
+                Houses on parade.
               </figcaption>
             </figure>
-          </Reveal>
+          </MaskImage>
         </div>
       </section>
 
@@ -211,8 +194,7 @@ export default function CampusLife() {
             title="Four forts, four houses"
             aside={
               <p className="lede">
-                The school's houses take their names from the forts of Rajasthan. Inter-house
-                competition runs across academics, sport and co-curricular life.
+                Inter-house competition runs across academics, sport and co-curricular life.
               </p>
             }
           />
@@ -240,22 +222,10 @@ export default function CampusLife() {
             title="More than two dozen pursuits"
             aside={
               <p className="lede">
-                The school publishes a long list of co-curricular activities. These are the names it
-                uses — from bird watching and robotics to Model United Nations and TEDx.
+                From bird watching and robotics to Model United Nations and TEDx.
               </p>
             }
           />
-
-          <Reveal>
-            <ul className="activity-chips">
-              {activities.map((activity) => (
-                <li key={activity}>
-                  <span className="activity-chips__dot" aria-hidden="true" />
-                  {activity}
-                </li>
-              ))}
-            </ul>
-          </Reveal>
 
           <div className="activities-section__marquee">
             <Marquee items={activities} duration={70} />
@@ -272,16 +242,12 @@ export default function CampusLife() {
             title="The school, in three frames"
             aside={
               <p className="lede">
-                The campus, the grounds and the community. Select an image to view it full screen;
-                use the arrow keys to move between frames.
+                Select an image to open it full screen; use the arrow keys to move between frames.
               </p>
             }
           />
           <ImageGallery />
-          <p className="gallery-section__note">
-            Images courtesy of Mayoor School. Further photography is available from the school
-            directly.
-          </p>
+          <p className="gallery-section__note">Images courtesy of Mayoor School.</p>
         </div>
       </section>
 
@@ -298,10 +264,7 @@ export default function CampusLife() {
             />
           </Reveal>
           <Reveal delay={0.1} className="page-cta__aside">
-            <p className="body-copy">
-              The school is at Alwar Gate, opposite the LIC office, on the Mayo College campus in
-              Ajmer.
-            </p>
+            <p className="body-copy">Alwar Gate, opposite the LIC office, in Ajmer.</p>
             <div className="page-cta__actions">
               <Link to="/connect#visit" className="btn btn--ink">
                 Plan a visit

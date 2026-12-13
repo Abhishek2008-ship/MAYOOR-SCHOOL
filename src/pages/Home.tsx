@@ -5,6 +5,7 @@ import { FacilityList } from '../components/FacilityList';
 import { Hero } from '../components/Hero';
 import { Icon } from '../components/Icon';
 import { Marquee } from '../components/Marquee';
+import { MaskImage } from '../components/Motion';
 import { MountainRidge, YearSeal, Arch } from '../components/Ornaments';
 import { Reveal, RevealRule } from '../components/Reveal';
 import { SectionHead } from '../components/SectionHead';
@@ -19,7 +20,6 @@ import {
   houses,
   leadership,
   milestones,
-  philosophy,
   school,
   vision,
 } from '../data/school';
@@ -49,12 +49,7 @@ function Timeline() {
     <div className="timeline">
       <aside className="timeline__aside">
         <YearSeal className="timeline__seal" />
-        <p className="timeline__note">
-          A school founded on a council&rsquo;s promise to Ajmer, and still keeping it.
-        </p>
-        <p className="timeline__quote">
-          &ldquo;{vision}&rdquo;
-        </p>
+        <p className="timeline__quote">&ldquo;{vision}&rdquo;</p>
         <span className="timeline__caption">The school&rsquo;s published vision</span>
       </aside>
 
@@ -121,21 +116,17 @@ export default function Home() {
 
               <Reveal delay={0.1}>
                 <p className="intro__lede">
-                  Mayoor School came into being on 9 July 1980 under the auspices of the Mayo
-                  College General Council. A co-educational day school, built opposite Mayo College
-                  on the historic Waddington Grounds.
+                  Founded in 1980, and still teaching on the same grounds beside Mayo College.
                 </p>
               </Reveal>
 
               <Reveal delay={0.16}>
                 <div className="intro__body">
                   <p>
-                    It was the vision of the Council&rsquo;s then President, H.H. Maharao
-                    Bhimsinghji of Kotah, to bring a public-school education to the children of the
-                    Ajmer region. The school opened with 186 boys and girls and seven teachers, and
-                    was inaugurated by Maharana Bhagwat Singhji of Udaipur.
+                    It opened on the Waddington Grounds with 186 children and seven teachers. Four
+                    decades later the aim is unchanged: educate the whole person, and do it with
+                    courtesy.
                   </p>
-                  <p>{philosophy}</p>
                 </div>
               </Reveal>
 
@@ -153,16 +144,18 @@ export default function Home() {
               </Reveal>
             </div>
 
-            <Reveal delay={0.12} className="intro__media">
-              <TiltCard className="intro__frame intro__frame--main" max={4}>
-                <img
-                  src={campusImages.building}
-                  alt="Mayoor School's stone-built academic blocks and colonnade seen across the playing field"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span className="intro__frame-label">The academic blocks</span>
-              </TiltCard>
+            <div className="intro__media">
+              <MaskImage delay={0.05}>
+                <TiltCard className="intro__frame intro__frame--main" max={4}>
+                  <img
+                    src={campusImages.building}
+                    alt="Mayoor School's stone-built academic blocks and colonnade seen across the playing field"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className="intro__frame-label">The academic blocks</span>
+                </TiltCard>
+              </MaskImage>
 
               <TiltCard className="intro__frame intro__frame--small" max={5}>
                 <img
@@ -176,7 +169,7 @@ export default function Home() {
               <div className="intro__seal">
                 <YearSeal />
               </div>
-            </Reveal>
+            </div>
           </div>
 
           <RevealRule className="intro__rule" />
@@ -193,10 +186,7 @@ export default function Home() {
             ))}
           </div>
           <Reveal>
-            <p className="facts__source">
-              Figures as published by the school in its Mandatory Public Disclosure and library and
-              staffing pages.
-            </p>
+            <p className="facts__source">Figures as published by the school.</p>
           </Reveal>
         </div>
       </section>
@@ -210,10 +200,7 @@ export default function Home() {
             title="Our Legacy"
             aside={
               <>
-                <p className="lede">
-                  Four decades of a single idea, kept by different hands: that a school should
-                  educate the whole person, and do it with courtesy.
-                </p>
+                <p className="lede">Four decades of one idea: educate the whole person.</p>
                 <Link to="/campus-life" className="link-underline legacy__link">
                   See the campus today
                   <Icon name="arrow" size={15} className="btn__arrow" />
@@ -232,44 +219,47 @@ export default function Home() {
           <SectionHead
             index="03"
             eyebrow="Campus Life"
-            title="Sixty-eight thousand square metres of possibility"
+            title="A campus for the whole day"
             aside={
               <p className="lede">
-                Laboratories and libraries, a shooting range and a skating arena, a hall for music
-                and an amphitheatre for assembly. The campus is planned as one walkable whole.
+                Classrooms, laboratories, studios and fields on sixty-eight thousand square metres,
+                planned as one walkable whole.
               </p>
             }
           />
 
           <div className="campus__body">
             <div className="campus__media">
-              <TiltCard className="campus__frame campus__frame--tall" max={5}>
-                <img
-                  src={campusImages.hero}
-                  alt="The Mayoor School campus and playing field with the Aravalli hills behind"
-                  loading="lazy"
-                  decoding="async"
-                />
-                <span className="campus__frame-caption">
-                  <span className="label">Madar Hill</span>
-                  <span>The campus from the south-east</span>
-                </span>
-              </TiltCard>
-
-              <div className="campus__stack">
-                <TiltCard className="campus__frame campus__frame--wide" max={5}>
+              <MaskImage>
+                <TiltCard className="campus__frame campus__frame--tall" max={5}>
                   <img
-                    src={campusImages.building}
-                    alt="The colonnade and red-roofed hall at Mayoor School"
+                    src={campusImages.hero}
+                    alt="The Mayoor School campus and playing field with the Aravalli hills behind"
                     loading="lazy"
                     decoding="async"
                   />
+                  <span className="campus__frame-caption">
+                    <span className="label">Madar Hill</span>
+                    <span>The campus from the south-east</span>
+                  </span>
                 </TiltCard>
+              </MaskImage>
+
+              <div className="campus__stack">
+                <MaskImage delay={0.12} inset={12}>
+                  <TiltCard className="campus__frame campus__frame--wide" max={5}>
+                    <img
+                      src={campusImages.building}
+                      alt="The colonnade and red-roofed hall at Mayoor School"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </TiltCard>
+                </MaskImage>
                 <div className="campus__stat">
                   <span className="campus__stat-figure">29</span>
                   <span className="campus__stat-label">
-                    Laboratories, including computer labs — as listed in the school&rsquo;s
-                    disclosure
+                    Laboratories, including computer labs
                   </span>
                 </div>
               </div>
@@ -296,8 +286,7 @@ export default function Home() {
             title="Four stages, one thread"
             aside={
               <p className="lede">
-                From the first morning of Nursery to the final board examination, the school teaches
-                within the CBSE framework and offers a Cambridge International pathway alongside it.
+                CBSE from Nursery to Class XII, with a Cambridge International pathway alongside.
               </p>
             }
           />
@@ -308,7 +297,7 @@ export default function Home() {
             <Reveal className="academics__foot-item">
               <span className="academics__foot-label">Affiliation</span>
               <span className="academics__foot-value">CBSE 1730037</span>
-              <span className="academics__foot-note">Valid 1 April 2025 – 31 March 2030</span>
+              <span className="academics__foot-note">Valid to 31 March 2030</span>
             </Reveal>
             <Reveal delay={0.06} className="academics__foot-item">
               <span className="academics__foot-label">International</span>
@@ -333,9 +322,8 @@ export default function Home() {
             title="The rest of the education"
             aside={
               <p className="lede">
-                Four houses, named for the forts of Rajasthan, hold the school&rsquo;s competitions.
-                Around them sit more than two dozen co-curricular pursuits — from robotics to
-                debating, from ecology to TEDx.
+                Four houses named for the forts of Rajasthan, and more than two dozen pursuits around
+                them.
               </p>
             }
           />
@@ -358,10 +346,6 @@ export default function Home() {
           </div>
 
           <Reveal className="beyond__foot">
-            <p>
-              Sport, music, dramatics and service are not additions to a Mayoor education — they are
-              part of how it is described by the school itself.
-            </p>
             <Link to="/campus-life#activities" className="link-underline">
               Activities &amp; houses
               <Icon name="arrow" size={15} className="btn__arrow" />
@@ -383,8 +367,8 @@ export default function Home() {
             </Reveal>
             <Reveal delay={0.1} className="faculty-strip__aside">
               <p className="body-copy">
-                One hundred and eight teachers, led by a senior management team. Names and roles
-                below are as published by the school; portraits are not reproduced here.
+                108 teachers, led by the senior management team the school publishes. Portraits are
+                not reproduced here.
               </p>
               <Link to="/faculty" className="link-underline">
                 Meet the faculty
@@ -431,8 +415,7 @@ export default function Home() {
 
           <Reveal delay={0.12}>
             <p className="admissions__lede">
-              Admissions run from Nursery through Class XII, across the CBSE and Cambridge
-              pathways. Applications are made through the school&rsquo;s own admissions portal.
+              Nursery to Class XII, through the school&rsquo;s own admissions portal.
             </p>
           </Reveal>
 
@@ -457,7 +440,6 @@ export default function Home() {
           <div className="admissions__meta">
             {[
               { label: 'Entry', value: 'Nursery – Class XII' },
-              { label: 'School type', value: 'Co-educational day school' },
               { label: 'Boards', value: 'CBSE · Cambridge' },
               { label: 'Portal', value: 'admissions.mayoorschool.org' },
             ].map((item, index) => (

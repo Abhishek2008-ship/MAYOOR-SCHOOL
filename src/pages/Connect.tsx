@@ -86,7 +86,7 @@ export default function Connect() {
         index="04"
         eyebrow="Connect"
         lines={['Come and', 'find us']}
-        lede="Mayoor School sits at Alwar Gate in Ajmer, opposite the LIC office, on the Mayo College campus along Ranade Marg — a short walk from Mayo College itself."
+        lede="Alwar Gate, opposite the LIC office, in Ajmer."
         image={campusImages.building}
         imageAlt="Mayoor School buildings seen across the field"
         imagePosition="70% center"
@@ -108,8 +108,7 @@ export default function Connect() {
             title="Where to write, call, or walk in"
             aside={
               <p className="lede">
-                The school office is the first point of contact for admissions, records and general
-                enquiries. The admissions portal handles applications directly.
+                The school office handles admissions, records and general enquiries.
               </p>
             }
           />
@@ -204,8 +203,8 @@ export default function Connect() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="lede enquiry__lede">
-                Send a note to the school office. Your message opens in your own email application,
-                addressed to {school.contact.email}, so you keep a copy of what you sent.
+                Your message opens in your own email application, addressed to{' '}
+                {school.contact.email}.
               </p>
             </Reveal>
             <Reveal delay={0.16}>
@@ -220,7 +219,7 @@ export default function Connect() {
                 </li>
                 <li>
                   <Icon name="check" size={15} />
-                  Please include your child&rsquo;s class if relevant
+                  Include your child&rsquo;s class if relevant
                 </li>
               </ul>
             </Reveal>
@@ -388,9 +387,8 @@ export default function Connect() {
             </Reveal>
             <Reveal delay={0.1}>
               <p className="body-copy admissions-page__body">
-                Applications for Nursery to Class XII are handled through the school&rsquo;s
-                admissions portal. The office can advise on availability, documentation and the
-                process for each stage.
+                Applications for Nursery to Class XII are handled through the school&rsquo;s portal.
+                The office can advise on availability and documentation.
               </p>
             </Reveal>
           </div>

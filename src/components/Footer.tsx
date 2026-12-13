@@ -44,9 +44,8 @@ export function Footer() {
               Mayoor<span className="footer__wordmark-dot">.</span>
             </Link>
             <p className="footer__statement">
-              A co-educational day school in Ajmer, founded in 1980 under the Mayo College General
-              Council. Nursery to Class XII, CBSE affiliated, and a registered Cambridge
-              International School.
+              A co-educational day school in Ajmer, Nursery to Class XII. CBSE affiliated and a
+              registered Cambridge International School.
             </p>
             <a
               className="footer__admissions"

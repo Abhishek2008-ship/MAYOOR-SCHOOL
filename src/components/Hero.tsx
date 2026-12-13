@@ -40,6 +40,7 @@ export function Hero() {
 
       <motion.div className="hero__veil" style={reduced ? undefined : { opacity: veilOpacity }} />
       <div className="hero__vignette" />
+      <div className="hero__corner" aria-hidden="true" />
       <ParticleField className="hero__particles" />
       <div className="hero__frame" aria-hidden="true" />
 
@@ -76,8 +77,7 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.1, delay: 0.85, ease: EASE }}
         >
-          Discover a world of learning, character, creativity and limitless possibilities at Mayoor
-          School, Ajmer.
+          A co-educational day school in Ajmer, from Nursery to Class XII, founded in 1980.
         </motion.p>
 
         <motion.div

@@ -7,7 +7,6 @@
  * Team, Library, Sports Infrastructure, CCA and House-system pages.
  *
  * Nothing here is invented. Where the school does not publish a fact
- * (for example, faculty photographs or a current enrolment figure)
  * the site says so instead of filling the gap.
  */
 
@@ -57,53 +56,39 @@ export const vision =
   'To be a progressive school where each child grows into a balanced individual, rooted in Indian culture, with a global outlook.';
 
 export const philosophy =
-  'The school describes education as the key to the evolution of the individual and the advancement of civilisation — a pursuit of balanced, all-round development in which service, innovation, creativity, sportsmanship and an appreciation of cultural identity carry as much weight as examination results.';
+  'The school calls education the key to the evolution of the individual and the advancement of civilisation.';
 
 /** Figures published in the school's Mandatory Public Disclosure and site pages. */
 export const facts = [
   { figure: '1980', label: 'Founded under the Mayo College General Council' },
-  { figure: '68,228', unit: 'm²', label: 'Campus area, including staff residences' },
-  { figure: '61', label: 'Classrooms, each of 48 square metres' },
-  { figure: '108', label: 'Teachers — 28 PGT, 36 TGT, 44 PRT' },
-  { figure: '41,898', label: 'Volumes held in the school library' },
-  { figure: '29', label: 'Laboratories, including computer labs' },
+  { figure: '68,228', unit: 'm²', label: 'Campus, including staff residences' },
+  { figure: '108', label: 'Teachers across three sections' },
+  { figure: '41,898', label: 'Volumes in the library' },
 ];
 
 export const milestones = [
   {
     marker: '1980',
     title: 'A vision for Ajmer',
-    body: 'H.H. Maharao Bhimsinghji of Kotah, then President of the Mayo College General Council, set out to bring a public-school education to the children of the Ajmer region. Mayoor School was founded on 9 July 1980 and inaugurated by Maharana Bhagwat Singhji of Udaipur.',
-    detail: 'Founded under the auspices of the Mayo College General Council',
+    body: 'Founded on 9 July 1980 under the Mayo College General Council, to bring a public-school education to the children of this region.',
+    detail: 'Inaugurated by Maharana Bhagwat Singhji of Udaipur',
   },
   {
     marker: '1980',
     title: 'One hundred and eighty-six',
-    body: 'The school opened on the historic Waddington Grounds with 186 boys and girls and seven teachers. Mr. Danmal Mathur served as the first Headmaster, with Mr. G.R. Naidoo as Office Superintendent.',
-    detail: '186 students · 7 teaching staff',
-  },
-  {
-    marker: 'A sister school',
-    title: 'Built beside Mayo College',
-    body: 'Planned as a sister institution to Mayo College, the campus rose on the site of vacant staff bungalows and the Waddington Ground — at the time among the finest football grounds of Mayo College, and today among the best turf wickets in Rajasthan.',
-    detail: 'Opposite Mayo College, along Ranade Marg',
-  },
-  {
-    marker: 'The growing years',
-    title: 'A school of the region',
-    body: 'Over the decades that followed, the student body grew to more than two thousand and the teaching community to over ninety members, as diversified sport and co-curricular activity became a hallmark of the institution.',
-    detail: 'A co-educational day school, Nursery to Class XII',
+    body: 'The school opened on the historic Waddington Grounds with 186 boys and girls and seven teachers, under its first Headmaster, Danmal Mathur.',
+    detail: '186 students · 7 teachers',
   },
   {
     marker: 'International',
     title: 'Cambridge, and beyond',
-    body: 'Alongside its CBSE affiliation, Mayoor became a registered Cambridge International School, and built a long-running partnership with The De Montfort School, Evesham, in the United Kingdom — spanning shared projects and student exchanges.',
-    detail: 'Cambridge International School IN920',
+    body: 'A registered Cambridge International School today, with a long partnership with The De Montfort School in Evesham, England.',
+    detail: 'Cambridge International IN920',
   },
   {
     marker: 'Today',
     title: 'A legacy in progress',
-    body: 'Mayoor School holds CBSE affiliation 1730037 through 2030, a 68,228 m² campus, twenty-nine laboratories and a library of more than forty-one thousand volumes — and a place in Ajmer that four generations of families have called their school.',
+    body: 'CBSE affiliation 1730037 through 2030, twenty-nine laboratories, and a library of more than forty-one thousand volumes.',
     detail: 'CBSE 1730037 · valid to 2030',
   },
 ];
@@ -115,10 +100,9 @@ export const stages = [
     name: 'Pre-Primary & Primary',
     range: 'Early years',
     summary:
-      'A gentle, generous beginning. The early years build language, number sense and curiosity through play, story, music and the routines of a happy school day.',
+      'A gentle beginning: language, number sense and curiosity through play, story and music.',
     points: [
       'Foundational literacy and numeracy',
-      'Activity-led classrooms and a dedicated primary activity hall for dance, aerobics and yoga',
       'Art, music and movement woven into the week',
     ],
   },
@@ -128,11 +112,10 @@ export const stages = [
     name: 'Middle School',
     range: 'Classes VI – VIII',
     summary:
-      'The years of widening horizons. Middle School introduces subject specialists, laboratories and the first real choice, while the house system gives every child a team to belong to.',
+      'Subject specialists, laboratories and the first real choice, with a house to belong to.',
     points: [
-      'Structured subject teaching across the sciences, humanities, languages and the arts',
-      'Cambridge Secondary I available alongside CBSE',
-      'Robotics, ecology and debate begin as serious pursuits',
+      'Sciences, humanities, languages and the arts',
+      'Cambridge Secondary I alongside CBSE',
     ],
   },
   {
@@ -141,12 +124,8 @@ export const stages = [
     name: 'Secondary',
     range: 'Classes IX – X',
     summary:
-      'Rigour with purpose. Students prepare for the CBSE Class X examinations while continuing sport, performance and service — the school’s commitment to balance held deliberately in place.',
-    points: [
-      'CBSE curriculum with continuous assessment',
-      'IGCSE available through the school’s Cambridge programme',
-      'Careers guidance and subject mentoring',
-    ],
+      'Rigour with purpose: preparation for the CBSE Class X examinations, with sport and service kept in place.',
+    points: ['CBSE curriculum with continuous assessment', 'IGCSE through the Cambridge programme'],
   },
   {
     id: 'senior',
@@ -154,12 +133,8 @@ export const stages = [
     name: 'Senior Secondary',
     range: 'Classes XI – XII',
     summary:
-      'Specialisation, and the beginning of a direction. Three streams — Science, Commerce and Humanities — with the subject combinations that carry students into higher study in India and abroad.',
-    points: [
-      'Science, Commerce and Humanities streams',
-      'Physics, Chemistry, Biology, Mathematics, Accountancy, Business Studies, Economics, History, Geography, Political Science and English',
-      'University guidance and alumni mentoring',
-    ],
+      'Specialisation in one of three streams, with the subjects that carry students into higher study.',
+    points: ['Science, Commerce and Humanities', 'University guidance and alumni mentoring'],
   },
 ];
 
@@ -183,42 +158,42 @@ export const facilities = [
     index: '01',
     name: 'The Science Block',
     icon: 'flask',
-    body: 'A dedicated science and CIE block houses nine laboratories — three each for Physics, Chemistry and Biology — alongside a robotics laboratory. The school’s disclosure lists twenty-nine laboratories in all, including computer labs.',
+    body: 'Nine laboratories — three each for Physics, Chemistry and Biology — with a robotics laboratory alongside.',
     meta: '9 science labs · Robotics lab',
   },
   {
     index: '02',
     name: 'The Library',
     icon: 'book',
-    body: 'A collection of 41,898 volumes, with 3,343 textbooks and 1,088 gifted books, supported by circulation and reservation services, an OPAC catalogue, reference desk and a digital library. Six newspapers and thirty magazines arrive each month.',
+    body: '41,898 volumes, a reference desk, an OPAC catalogue and a digital library.',
     meta: '41,898 volumes',
   },
   {
     index: '03',
     name: 'Sport & The Grounds',
     icon: 'field',
-    body: 'The historic Waddington Grounds carry cricket with a turf pitch, football and hockey fields, two flood-lit basketball courts and two clay tennis courts. A shooting range, swimming complex, climbing wall, skating arena and indoor table-tennis facility complete the estate.',
+    body: 'A turf cricket wicket, football and hockey fields, flood-lit basketball and clay tennis courts.',
     meta: 'Turf wicket · 2 tennis courts',
   },
   {
     index: '04',
     name: 'Performance & The Chowk',
     icon: 'stage',
-    body: 'An air-conditioned multi-purpose hall and two concert stages host the school’s music, dance and drama. Outdoors, the amphitheatre known as The Chowk gathers the school for assembly, performance and celebration.',
+    body: 'An air-conditioned hall and two concert stages, with The Chowk amphitheatre for assembly.',
     meta: 'The Chowk amphitheatre',
   },
   {
     index: '05',
     name: 'Art & Music Schools',
     icon: 'brush',
-    body: 'The Kotah Art School and the Music School give studio space and specialist teaching to the visual and performing arts — a long-standing part of a Mayoor education rather than an addition to it.',
+    body: 'The Kotah Art School and the Music School give studio space to the visual and performing arts.',
     meta: 'Kotah Art School · Music School',
   },
   {
     index: '06',
     name: 'Academic & ICT Blocks',
     icon: 'block',
-    body: 'Sixty-one classrooms of forty-eight square metres each, academic and administrative blocks, ICT provision and an infirmary — a campus planned as a single, walkable whole.',
+    body: 'Sixty-one classrooms, academic and administrative blocks, ICT provision and an infirmary.',
     meta: '61 classrooms',
   },
 ];
@@ -299,8 +274,7 @@ export const gallery: GalleryItem[] = [
     src: '/images/mayoor/hero/mayoor-campus-main.webp',
     alt: 'Aerial view of Mayoor School, Ajmer, with its red-roofed hall, stone buildings and playing field against the Aravalli hills',
     title: 'The Campus & Madar Hill',
-    caption:
-      'Stone buildings, the red-roofed hall and the great lawn — set against the ridge of Madar Hill.',
+    caption: 'Stone buildings, the red-roofed hall and the great lawn, with Madar Hill beyond.',
     category: 'Campus',
   },
   {
@@ -308,8 +282,7 @@ export const gallery: GalleryItem[] = [
     src: '/images/mayoor/campus/mayoor-campus-building.jpg',
     alt: 'Mayoor School academic buildings and colonnade seen across the green playing field',
     title: 'The Waddington Grounds',
-    caption:
-      'The historic Waddington Grounds, once among Mayo College’s finest football fields, now home to some of Rajasthan’s best turf wickets.',
+    caption: 'The historic grounds, once among Mayo College’s finest football fields.',
     category: 'Campus',
     position: '70% center',
   },
@@ -318,8 +291,7 @@ export const gallery: GalleryItem[] = [
     src: '/images/mayoor/infrastructure/mayoor-campus-infrastructure.jpg',
     alt: 'Students of Mayoor School in blue and yellow house colours performing on the field during the annual sports day',
     title: 'Annual Sports Day',
-    caption:
-      'Houses on parade for the annual sports day — Chittorgarh, Ranthambore, Mehrangarh and Kumbhalgarh in the field together.',
+    caption: 'Houses on parade: Chittorgarh, Ranthambore, Mehrangarh and Kumbhalgarh.',
     category: 'Community',
   },
 ];

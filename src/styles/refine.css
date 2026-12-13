@@ -1,0 +1,226 @@
+/* =========================================================
+   REFINEMENT LAYER
+   Typographic polish, restrained rhythm and the newer
+   cinematic media reveals. Loaded last so it can adjust
+   the section sheets without rewriting them.
+   ========================================================= */
+
+/* ---------- Motion helpers ---------- */
+
+.mask-media {
+  overflow: hidden;
+  will-change: clip-path;
+}
+
+.mask-media {
+  display: block;
+}
+
+.parallax {
+  will-change: transform;
+}
+
+.section--dark .parallax img,
+.section--dark .mask-media img {
+  scale: 1.06;
+}
+
+/* ---------- Global type polish ---------- */
+
+p,
+li,
+dd,
+address {
+  text-wrap: pretty;
+}
+
+.eyebrow {
+  font-size: 0.665rem;
+  font-weight: 500;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.eyebrow__index {
+  letter-spacing: 0.1em;
+}
+
+.label {
+  letter-spacing: 0.2em;
+  font-weight: 500;
+}
+
+blockquote {
+  text-wrap: balance;
+}
+
+/* Readability: keep body measures short and leading generous. */
+.intro__body,
+.body-copy,
+.milestone__text,
+.stages__summary {
+  line-height: 1.75;
+}
+
+/* Serif accents keep their weight, not their hairline. */
+.intro__lede,
+.timeline__quote,
+.campus-intro__lede,
+.milestone__title,
+.fact__figure,
+.house__name,
+.stream-card__name,
+.faculty-card__name,
+.profile__name {
+  font-weight: 400;
+}
+
+.intro__lede,
+.campus-intro__lede {
+  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
+  line-height: 1.5;
+  letter-spacing: -0.008em;
+}
+
+.fact__figure {
+  letter-spacing: -0.015em;
+}
+
+.fact__label {
+  font-size: 0.78rem;
+  line-height: 1.55;
+  letter-spacing: 0.005em;
+}
+
+.facts__source {
+  font-size: 0.7rem;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Navigation ---------- */
+
+.nav__link {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.brand__name {
+  font-size: 1.08rem;
+  letter-spacing: 0.01em;
+}
+
+.brand__place {
+  font-size: 0.55rem;
+  letter-spacing: 0.26em;
+}
+
+/* ---------- Hero ---------- */
+
+/* The supplied aerial carries a photographer's watermark in its top-left
+   corner. A soft corner shade removes it without touching the subject. */
+.hero__corner {
+  position: absolute;
+  inset: 0 auto auto 0;
+  width: min(54%, 640px);
+  height: 48%;
+  pointer-events: none;
+  background: radial-gradient(
+    58% 62% at 0% 14%,
+    rgba(9, 22, 18, 0.96),
+    rgba(9, 22, 18, 0.52) 44%,
+    rgba(9, 22, 18, 0) 78%
+  );
+}
+
+.campus__frame::after,
+.intro__frame--main::after,
+.campus-intro__frame::after,
+.facilities-section__frame::after,
+.sport__image::after,
+.gallery__frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(
+    36% 30% at 0% 10%,
+    rgba(9, 22, 18, 0.94),
+    rgba(9, 22, 18, 0) 72%
+  );
+}
+
+.campus-intro__frame,
+.facilities-section__frame,
+.sport__image,
+.gallery__frame {
+  position: relative;
+}
+
+.campus__frame-caption,
+.intro__frame-label,
+.campus-intro__frame-label,
+.facilities-section__caption,
+.gallery__caption,
+.gallery__frame-veil {
+  z-index: 2;
+}
+
+.hero__lede {
+  max-width: 40ch;
+  line-height: 1.65;
+}
+
+/* ---------- Section rhythm ---------- */
+
+.section-head {
+  margin-bottom: clamp(2.5rem, 4vw, 3.75rem);
+}
+
+.academics__foot {
+  margin-top: clamp(2.25rem, 4vw, 3.25rem);
+}
+
+.ridge--ivory {
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.section-head__aside .lede {
+  max-width: 46ch;
+}
+
+/* ---------- Cards & interactive surfaces ---------- */
+
+.house,
+.faculty-card,
+.stream-card,
+.environment__item,
+.sport__item,
+.profile {
+  transition: border-color 0.6s var(--ease-out), background-color 0.6s var(--ease-out),
+    color 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 640px) {
+  .eyebrow {
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+  }
+
+  .intro__lede,
+  .campus-intro__lede {
+    font-size: 1.14rem;
+  }
+
+  .milestone__text {
+    font-size: 0.95rem;
+  }
+
+  .hero__lede {
+    max-width: 32ch;
+  }
+}
