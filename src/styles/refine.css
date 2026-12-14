@@ -16,6 +16,12 @@
   display: block;
 }
 
+.intro__frame__mask {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
 .parallax {
   will-change: transform;
 }

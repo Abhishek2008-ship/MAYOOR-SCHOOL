@@ -213,18 +213,20 @@ export default function CampusLife() {
           </div>
 
           <Reveal className="photo-band">
-            <figure className="photo-band__frame">
-              <img
-                src={photos.houseStands}
-                alt="Students of Mayoor School filling the stands in house colours"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                <span className="label">Inter-house</span>
-                <span>The whole school, in house colours.</span>
-              </figcaption>
-            </figure>
+            <MaskImage delay={0.06}>
+              <figure className="photo-band__frame">
+                <img
+                  src={photos.houseStands}
+                  alt="Students of Mayoor School filling the stands in house colours"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <span className="label">Inter-house</span>
+                  <span>The whole school, in house colours.</span>
+                </figcaption>
+              </figure>
+            </MaskImage>
           </Reveal>
         </div>
       </section>

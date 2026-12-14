@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Counter } from '../components/Counter';
 import { Icon } from '../components/Icon';
+import { MaskImage } from '../components/Motion';
 import { Arch, YearSeal } from '../components/Ornaments';
 import { PageHeader } from '../components/PageHeader';
 import { Reveal } from '../components/Reveal';
@@ -209,18 +210,20 @@ export default function Academics() {
           </div>
 
           <Reveal>
-            <figure className="environment__feature">
-              <img
-                src={photos.robotics}
-                alt="Students building and testing robotics models in the school laboratory"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                <span className="label">The robotics laboratory</span>
-                Models built and tested by students.
-              </figcaption>
-            </figure>
+            <MaskImage delay={0.06}>
+              <figure className="environment__feature">
+                <img
+                  src={photos.robotics}
+                  alt="Students building and testing robotics models in the school laboratory"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <span className="label">The robotics laboratory</span>
+                  Models built and tested by students.
+                </figcaption>
+              </figure>
+            </MaskImage>
           </Reveal>
         </div>
       </section>

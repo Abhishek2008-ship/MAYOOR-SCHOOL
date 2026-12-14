@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Icon } from '../components/Icon';
+import { MaskImage } from '../components/Motion';
 import { Arch } from '../components/Ornaments';
 import { PageHeader } from '../components/PageHeader';
 import { Reveal } from '../components/Reveal';
@@ -147,18 +148,20 @@ export default function Faculty() {
 
         <div className="shell">
           <Reveal className="photo-band">
-            <figure className="photo-band__frame">
-              <img
-                src={photos.scienceExhibition}
-                alt="Students presenting their project models at a science exhibition at Mayoor School"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                <span className="label">Learning on show</span>
-                <span>Students present the work themselves.</span>
-              </figcaption>
-            </figure>
+            <MaskImage delay={0.06}>
+              <figure className="photo-band__frame">
+                <img
+                  src={photos.scienceExhibition}
+                  alt="Students presenting their project models at a science exhibition at Mayoor School"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <span className="label">Learning on show</span>
+                  <span>Students present the work themselves.</span>
+                </figcaption>
+              </figure>
+            </MaskImage>
           </Reveal>
         </div>
       </section>

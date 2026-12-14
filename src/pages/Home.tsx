@@ -150,12 +150,14 @@ export default function Home() {
               </MaskImage>
 
               <TiltCard className="intro__frame intro__frame--small" max={5}>
-                                  <img
+                <MaskImage className="intro__frame__mask" delay={0.12} inset={10}>
+                  <img
                     src={photos.fieldRunning}
                     alt="Students of Mayoor School running with house flags across the field"
                     loading="lazy"
                     decoding="async"
                   />
+                </MaskImage>
               </TiltCard>
 
               <div className="intro__seal">
@@ -451,18 +453,20 @@ export default function Home() {
           </div>
 
           <Reveal className="photo-band">
-            <figure className="photo-band__frame">
-              <img
-                src={photos.teaching}
-                alt="A teacher talking with a group of students around a table at Mayoor School"
-                loading="lazy"
-                decoding="async"
-              />
-              <figcaption>
-                <span className="label">In the classroom</span>
-                <span>Small groups, close attention.</span>
-              </figcaption>
-            </figure>
+            <MaskImage delay={0.06}>
+              <figure className="photo-band__frame">
+                <img
+                  src={photos.teaching}
+                  alt="A teacher talking with a group of students around a table at Mayoor School"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption>
+                  <span className="label">In the classroom</span>
+                  <span>Small groups, close attention.</span>
+                </figcaption>
+              </figure>
+            </MaskImage>
           </Reveal>
         </div>
       </section>

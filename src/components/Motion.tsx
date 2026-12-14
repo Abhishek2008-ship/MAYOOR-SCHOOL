@@ -24,8 +24,8 @@ export function MaskImage({
   return (
     <motion.div
       className={className ? `mask-media ${className}` : 'mask-media'}
-      initial={reduced ? false : { clipPath: `inset(${inset}% ${inset + 2}% ${inset}% ${inset + 2}%)` }}
-      whileInView={{ clipPath: 'inset(0% 0% 0% 0%)' }}
+      initial={reduced ? false : { clipPath: `inset(${inset}% ${inset + 2}% ${inset}% ${inset + 2}%)`, scale: 1.09 }}
+      whileInView={{ clipPath: 'inset(0% 0% 0% 0%)', scale: 1 }}
       viewport={{ once: true, margin: '-10% 0px' }}
       transition={{ duration: 1.4, delay, ease: EASE }}
     >
