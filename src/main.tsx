@@ -11,6 +11,7 @@ import './styles/components.css';
 import './styles/sections.css';
 import './styles/pages.css';
 import './styles/refine.css';
+import './styles/premium.css';
 
 createRoot(document.getElementById('root') as HTMLElement).render(
   <StrictMode>

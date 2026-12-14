@@ -12,6 +12,9 @@ import { ParticleField } from './ThreeElements/ParticleField';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
+/** The school's own aerial photograph — kept exactly as supplied. */
+const HERO_IMAGE = '/images/mayoor/hero/mayoor-campus-main.webp';
+
 export function Hero() {
   const reduced = useReducedMotion();
   const prefersReduced = usePrefersReducedMotion();
@@ -32,8 +35,8 @@ export function Hero() {
         style={reduced ? undefined : { y: mediaY, scale: mediaScale }}
       >
         <img
-          src="/images/mayoor/hero/mayoor-campus-main.webp"
-          alt="Aerial view of Mayoor School, Ajmer: stone academic buildings and the red-roofed hall beside a wide green field, with the Aravalli hills beyond"
+          src={HERO_IMAGE}
+          alt="Mayoor School, Ajmer: the stone academic buildings and red-roofed hall beside the green field, with Madar Hill behind"
           decoding="async"
         />
       </motion.div>

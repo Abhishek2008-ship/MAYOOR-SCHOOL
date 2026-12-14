@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Counter } from '../components/Counter';
 import { FacilityList } from '../components/FacilityList';
 import { Icon } from '../components/Icon';
 import { ImageGallery } from '../components/ImageGallery';
@@ -10,7 +11,7 @@ import { Reveal } from '../components/Reveal';
 import { SectionHead } from '../components/SectionHead';
 import { SplitHeading } from '../components/SplitHeading';
 import { TiltCard } from '../components/TiltCard';
-import { activities, campusImages, houses } from '../data/school';
+import { activities, houses, photos } from '../data/school';
 
 const sport = [
   { name: 'Cricket', detail: 'A turf pitch on the Waddington Grounds' },
@@ -38,9 +39,9 @@ export default function CampusLife() {
         eyebrow="Campus Life"
         lines={['A campus made', 'for the whole day']}
         lede="Stone buildings, a great lawn and Madar Hill behind them — on one walkable campus."
-        image={campusImages.building}
-        imageAlt="Mayoor School's academic buildings across the playing field"
-        imagePosition="60% center"
+        image={photos.arches}
+        imageAlt="Mayoor School's stone academic blocks beside the lawn"
+        imagePosition="center 58%"
         meta={
           <>
             <span>Waddington Grounds</span>
@@ -78,14 +79,14 @@ export default function CampusLife() {
               <MaskImage delay={0.08}>
                 <div className="campus-intro__frame">
                   <img
-                    src={campusImages.hero}
-                    alt="Aerial view of Mayoor School's campus with the Aravalli hills and Madar Hill behind"
+                    src={photos.courtyard}
+                    alt="The cloistered courtyard and games court at Mayoor School"
                     loading="lazy"
                     decoding="async"
                   />
                   <span className="campus-intro__frame-label">
-                    <span className="label">The campus</span>
-                    From the south-east, with Madar Hill beyond
+                    <span className="label">The courtyard</span>
+                    Arcades of local stone around the school court
                   </span>
                 </div>
               </MaskImage>
@@ -99,7 +100,7 @@ export default function CampusLife() {
             {campusStats.map((stat, index) => (
               <Reveal key={stat.label} delay={index * 0.05} className="fact">
                 <span className="fact__figure">
-                  {stat.figure}
+                  <Counter value={stat.figure} />
                   {stat.unit ? <sup>{stat.unit}</sup> : null}
                 </span>
                 <span className="fact__label">{stat.label}</span>
@@ -123,13 +124,13 @@ export default function CampusLife() {
             <MaskImage className="facilities-section__media" delay={0.05}>
               <TiltCard className="facilities-section__frame" max={5}>
                 <img
-                  src={campusImages.building}
-                  alt="The stone colonnade and red-roofed hall at Mayoor School, Ajmer"
+                  src={photos.biologyLab}
+                  alt="Students at microscope benches in the biology laboratory at Mayoor School"
                   loading="lazy"
                   decoding="async"
                 />
                 <span className="facilities-section__caption">
-                  The academic blocks and hall, seen from the field
+                  Practical work in the biology laboratory
                 </span>
               </TiltCard>
             </MaskImage>
@@ -170,15 +171,15 @@ export default function CampusLife() {
             <figure>
               <div className="sport__image">
                 <img
-                  src={campusImages.grounds}
-                  alt="Mayoor School students in house colours performing on the field during the annual sports day"
+                  src={photos.drill}
+                  alt="Mayoor School students in formation on the field during a mass drill"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption>
-                <span className="label">Annual Sports Day</span>
-                Houses on parade.
+                <span className="label">On the Grounds</span>
+                A mass drill on the Waddington Grounds.
               </figcaption>
             </figure>
           </MaskImage>
@@ -210,6 +211,21 @@ export default function CampusLife() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal className="photo-band">
+            <figure className="photo-band__frame">
+              <img
+                src={photos.houseStands}
+                alt="Students of Mayoor School filling the stands in house colours"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="label">Inter-house</span>
+                <span>The whole school, in house colours.</span>
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </section>
 
@@ -239,7 +255,7 @@ export default function CampusLife() {
           <SectionHead
             index="06"
             eyebrow="Gallery"
-            title="The school, in three frames"
+            title="The school, frame by frame"
             aside={
               <p className="lede">
                 Select an image to open it full screen; use the arrow keys to move between frames.

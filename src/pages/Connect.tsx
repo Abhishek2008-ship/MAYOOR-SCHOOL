@@ -4,7 +4,7 @@ import { PageHeader } from '../components/PageHeader';
 import { Reveal } from '../components/Reveal';
 import { SectionHead } from '../components/SectionHead';
 import { SplitHeading } from '../components/SplitHeading';
-import { campusImages, school } from '../data/school';
+import { photos, school } from '../data/school';
 
 const subjects = ['Admissions', 'Campus visit', 'Academics', 'General enquiry'];
 
@@ -87,9 +87,9 @@ export default function Connect() {
         eyebrow="Connect"
         lines={['Come and', 'find us']}
         lede="Alwar Gate, opposite the LIC office, in Ajmer."
-        image={campusImages.building}
-        imageAlt="Mayoor School buildings seen across the field"
-        imagePosition="70% center"
+        image={photos.quadrangle}
+        imageAlt="The red sandstone quadrangle at Mayoor School, Ajmer"
+        imagePosition="center 55%"
         meta={
           <>
             <span>Alwar Gate, Ajmer</span>

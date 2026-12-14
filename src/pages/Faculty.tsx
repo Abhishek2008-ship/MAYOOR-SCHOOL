@@ -5,7 +5,7 @@ import { PageHeader } from '../components/PageHeader';
 import { Reveal } from '../components/Reveal';
 import { SectionHead } from '../components/SectionHead';
 import { SplitHeading } from '../components/SplitHeading';
-import { campusImages, departments, leadership, school } from '../data/school';
+import { departments, leadership, photos, school } from '../data/school';
 
 function initials(name: string) {
   return name
@@ -23,9 +23,9 @@ export default function Faculty() {
         eyebrow="Our Faculty"
         lines={['A school is', 'its teachers']}
         lede="108 teachers — 28 PGT, 36 TGT and 44 PRT — led by the senior management team."
-        image={campusImages.grounds}
-        imageAlt="Mayoor School students on the field"
-        imagePosition="center 40%"
+        image={photos.teaching}
+        imageAlt="A teacher talking with students around a table at Mayoor School"
+        imagePosition="center 42%"
         meta={
           <>
             <span>108 teachers</span>
@@ -142,6 +142,23 @@ export default function Faculty() {
                 <Icon name="arrow" size={15} className="btn__arrow" />
               </Link>
             </div>
+          </Reveal>
+        </div>
+
+        <div className="shell">
+          <Reveal className="photo-band">
+            <figure className="photo-band__frame">
+              <img
+                src={photos.scienceExhibition}
+                alt="Students presenting their project models at a science exhibition at Mayoor School"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="label">Learning on show</span>
+                <span>Students present the work themselves.</span>
+              </figcaption>
+            </figure>
           </Reveal>
         </div>
       </section>

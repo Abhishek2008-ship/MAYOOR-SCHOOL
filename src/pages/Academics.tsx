@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { Counter } from '../components/Counter';
 import { Icon } from '../components/Icon';
 import { Arch, YearSeal } from '../components/Ornaments';
 import { PageHeader } from '../components/PageHeader';
@@ -6,7 +7,7 @@ import { Reveal } from '../components/Reveal';
 import { SectionHead } from '../components/SectionHead';
 import { SplitHeading } from '../components/SplitHeading';
 import { StageTabs } from '../components/StageTabs';
-import { campusImages, philosophy, streams, vision } from '../data/school';
+import { philosophy, photos, streams, vision } from '../data/school';
 
 const environment = [
   { figure: '61', label: 'Classrooms, each of 48 square metres' },
@@ -32,9 +33,9 @@ export default function Academics() {
         eyebrow="Academics"
         lines={['The shape of a', 'Mayoor education']}
         lede="CBSE from Nursery to Class XII, with a Cambridge International pathway alongside."
-        image={campusImages.hero}
-        imageAlt="Mayoor School campus and grounds"
-        imagePosition="center 45%"
+        image={photos.chemistryLab}
+        imageAlt="Students at practical work in a chemistry laboratory at Mayoor School"
+        imagePosition="center 48%"
         meta={
           <>
             <span>CBSE 1730037</span>
@@ -189,7 +190,9 @@ export default function Academics() {
           <div className="environment__grid">
             {environment.map((item, index) => (
               <Reveal key={item.label} delay={index * 0.06} className="environment__item">
-                <span className="environment__figure">{item.figure}</span>
+                <span className="environment__figure">
+                  <Counter value={item.figure} />
+                </span>
                 <p className="environment__label">{item.label}</p>
               </Reveal>
             ))}
@@ -204,6 +207,21 @@ export default function Academics() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal>
+            <figure className="environment__feature">
+              <img
+                src={photos.robotics}
+                alt="Students building and testing robotics models in the school laboratory"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="label">The robotics laboratory</span>
+                Models built and tested by students.
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </section>
 

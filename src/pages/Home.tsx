@@ -1,6 +1,7 @@
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
+import { Counter } from '../components/Counter';
 import { FacilityList } from '../components/FacilityList';
 import { Hero } from '../components/Hero';
 import { Icon } from '../components/Icon';
@@ -13,16 +14,7 @@ import { SplitHeading } from '../components/SplitHeading';
 import { StageTabs } from '../components/StageTabs';
 import { TiltCard } from '../components/TiltCard';
 import { Orbital } from '../components/ThreeElements/Orbital';
-import {
-  activities,
-  campusImages,
-  facts,
-  houses,
-  leadership,
-  milestones,
-  school,
-  vision,
-} from '../data/school';
+import { activities, facts, houses, leadership, milestones, photos, school, vision } from '../data/school';
 
 const EASE = [0.16, 1, 0.3, 1] as const;
 
@@ -148,8 +140,8 @@ export default function Home() {
               <MaskImage delay={0.05}>
                 <TiltCard className="intro__frame intro__frame--main" max={4}>
                   <img
-                    src={campusImages.building}
-                    alt="Mayoor School's stone-built academic blocks and colonnade seen across the playing field"
+                    src={photos.scienceBlock}
+                    alt="The Science and CIE block at Mayoor School, a stone building beside the lawn"
                     loading="lazy"
                     decoding="async"
                   />
@@ -158,12 +150,12 @@ export default function Home() {
               </MaskImage>
 
               <TiltCard className="intro__frame intro__frame--small" max={5}>
-                <img
-                  src={campusImages.grounds}
-                  alt="Students in house colours on the field at Mayoor School's annual sports day"
-                  loading="lazy"
-                  decoding="async"
-                />
+                                  <img
+                    src={photos.fieldRunning}
+                    alt="Students of Mayoor School running with house flags across the field"
+                    loading="lazy"
+                    decoding="async"
+                  />
               </TiltCard>
 
               <div className="intro__seal">
@@ -178,7 +170,7 @@ export default function Home() {
             {facts.map((fact, index) => (
               <Reveal key={fact.label} delay={index * 0.05} className="fact">
                 <span className="fact__figure">
-                  {fact.figure}
+                  <Counter value={fact.figure} />
                   {'unit' in fact && fact.unit ? <sup>{fact.unit}</sup> : null}
                 </span>
                 <span className="fact__label">{fact.label}</span>
@@ -233,8 +225,9 @@ export default function Home() {
               <MaskImage>
                 <TiltCard className="campus__frame campus__frame--tall" max={5}>
                   <img
-                    src={campusImages.hero}
-                    alt="The Mayoor School campus and playing field with the Aravalli hills behind"
+                    src={photos.drill}
+                    alt="Students of Mayoor School in formation on the playing field during a mass drill"
+                    style={{ objectPosition: 'center 46%' }}
                     loading="lazy"
                     decoding="async"
                   />
@@ -249,8 +242,8 @@ export default function Home() {
                 <MaskImage delay={0.12} inset={12}>
                   <TiltCard className="campus__frame campus__frame--wide" max={5}>
                     <img
-                      src={campusImages.building}
-                      alt="The colonnade and red-roofed hall at Mayoor School"
+                      src={photos.colonnade}
+                      alt="The covered colonnade walkway between the academic blocks at Mayoor School"
                       loading="lazy"
                       decoding="async"
                     />
@@ -308,6 +301,71 @@ export default function Home() {
               <span className="academics__foot-label">Teaching faculty</span>
               <span className="academics__foot-value">108 teachers</span>
               <span className="academics__foot-note">28 PGT · 36 TGT · 44 PRT</span>
+            </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ---------------- Interlude: life in three frames ---------------- */}
+      <section className="interlude" id="life" aria-label="Life at Mayoor, in photographs">
+        <div className="shell interlude__grid">
+          <div className="interlude__stack">
+            <MaskImage className="interlude__frame interlude__frame--main">
+              <img
+                src={photos.robotics}
+                alt="Students building and testing robotics models in the school laboratory"
+                loading="lazy"
+                decoding="async"
+              />
+            </MaskImage>
+            <MaskImage className="interlude__frame interlude__frame--overlay" delay={0.14} inset={12}>
+              <img
+                src={photos.cricket}
+                alt="A Mayoor School batsman playing a shot on the turf cricket wicket"
+                loading="lazy"
+                decoding="async"
+              />
+            </MaskImage>
+            <MaskImage className="interlude__frame interlude__frame--peek" delay={0.24} inset={14}>
+              <img
+                src={photos.artSchool}
+                alt="Framed student artwork on the walls of the Kotah Art School"
+                loading="lazy"
+                decoding="async"
+              />
+            </MaskImage>
+          </div>
+
+          <div className="interlude__text">
+            <Reveal>
+              <p className="eyebrow">Life at Mayoor</p>
+              <SplitHeading
+                className="h2 interlude__title"
+                lines={['Three rooms,', 'one afternoon.']}
+                accentWord="afternoon."
+              />
+            </Reveal>
+            <Reveal delay={0.1}>
+              <ul className="interlude__keys">
+                <li>
+                  <span className="label">01</span>
+                  <span>
+                    <strong>The robotics laboratory</strong> — models built and tested by students.
+                  </span>
+                </li>
+                <li>
+                  <span className="label">02</span>
+                  <span>
+                    <strong>The Kotah Art School</strong> — studio space for the visual arts.
+                  </span>
+                </li>
+                <li>
+                  <span className="label">03</span>
+                  <span>
+                    <strong>The Waddington Grounds</strong> — cricket on a turf wicket.
+                  </span>
+                </li>
+              </ul>
             </Reveal>
           </div>
         </div>
@@ -391,6 +449,21 @@ export default function Home() {
               </Reveal>
             ))}
           </div>
+
+          <Reveal className="photo-band">
+            <figure className="photo-band__frame">
+              <img
+                src={photos.teaching}
+                alt="A teacher talking with a group of students around a table at Mayoor School"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span className="label">In the classroom</span>
+                <span>Small groups, close attention.</span>
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </section>
 

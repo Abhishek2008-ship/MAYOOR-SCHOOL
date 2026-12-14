@@ -258,46 +258,143 @@ export const departments = [
   'Physical Education',
 ];
 
+/**
+ * Photographs of Mayoor School, Ajmer, taken from the school's own website
+ * and photo albums (mayoorschool.org). Each path names what the frame shows.
+ */
+export const photos = {
+  schoolAtDusk: '/images/mayoor/hero/campus-evening.webp',
+  courtyard: '/images/mayoor/campus/campus-courtyard.webp',
+  arches: '/images/mayoor/campus/campus-arches.webp',
+  colonnade: '/images/mayoor/campus/campus-colonnade.webp',
+  quadrangle: '/images/mayoor/campus/campus-quadrangle.webp',
+  scienceBlock: '/images/mayoor/campus/campus-science-block.webp',
+  chemistryLab: '/images/mayoor/facilities/lab-chemistry.webp',
+  biologyLab: '/images/mayoor/facilities/lab-biology.webp',
+  robotics: '/images/mayoor/facilities/robotics-lab.webp',
+  artSchool: '/images/mayoor/facilities/art-school.webp',
+  brassArt: '/images/mayoor/facilities/brass-statues.webp',
+  stage: '/images/mayoor/life/stage-performance.webp',
+  play: '/images/mayoor/life/stage-play.webp',
+  dance: '/images/mayoor/life/dance-hall.webp',
+  houseStands: '/images/mayoor/life/house-stands.webp',
+  scienceExhibition: '/images/mayoor/life/science-exhibition.webp',
+  flagCeremony: '/images/mayoor/life/flag-ceremony.webp',
+  drill: '/images/mayoor/sport/sports-drill.webp',
+  cricket: '/images/mayoor/sport/cricket.webp',
+  athletics: '/images/mayoor/sport/athletics.webp',
+  fieldRunning: '/images/mayoor/sport/field-running.webp',
+  equestrian: '/images/mayoor/sport/equestrian.webp',
+  gymnastics: '/images/mayoor/sport/gymnastics.webp',
+  teaching: '/images/mayoor/people/teacher-students.webp',
+};
+
 export type GalleryItem = {
   id: string;
   src: string;
   alt: string;
   title: string;
   caption: string;
-  category: 'Campus' | 'Grounds' | 'Community';
+  category: 'Campus' | 'Grounds' | 'Community' | 'Learning';
   position?: string;
 };
 
 export const gallery: GalleryItem[] = [
   {
-    id: 'campus',
-    src: '/images/mayoor/hero/mayoor-campus-main.webp',
-    alt: 'Aerial view of Mayoor School, Ajmer, with its red-roofed hall, stone buildings and playing field against the Aravalli hills',
-    title: 'The Campus & Madar Hill',
-    caption: 'Stone buildings, the red-roofed hall and the great lawn, with Madar Hill beyond.',
+    id: 'courtyard',
+    src: photos.courtyard,
+    alt: 'The cloistered courtyard and games court at Mayoor School, Ajmer',
+    title: 'The Courtyard',
+    caption: 'Arcades of local stone around the school court.',
     category: 'Campus',
   },
   {
-    id: 'building',
-    src: '/images/mayoor/campus/mayoor-campus-building.jpg',
-    alt: 'Mayoor School academic buildings and colonnade seen across the green playing field',
+    id: 'arches',
+    src: photos.arches,
+    alt: 'A stone academic block at Mayoor School framed by trees and a lawn',
+    title: 'The Academic Blocks',
+    caption: 'Classrooms and departments, one block after another.',
+    category: 'Campus',
+    position: 'center 60%',
+  },
+  {
+    id: 'drill',
+    src: photos.drill,
+    alt: 'Mayoor students in formation on the field during a mass drill',
     title: 'The Waddington Grounds',
     caption: 'The historic grounds, once among Mayo College’s finest football fields.',
-    category: 'Campus',
-    position: '70% center',
+    category: 'Grounds',
   },
   {
-    id: 'sports',
-    src: '/images/mayoor/infrastructure/mayoor-campus-infrastructure.jpg',
-    alt: 'Students of Mayoor School in blue and yellow house colours performing on the field during the annual sports day',
-    title: 'Annual Sports Day',
-    caption: 'Houses on parade: Chittorgarh, Ranthambore, Mehrangarh and Kumbhalgarh.',
+    id: 'cricket',
+    src: photos.cricket,
+    alt: 'A Mayoor School batsman playing a shot on the turf cricket wicket',
+    title: 'Cricket on the Turf',
+    caption: 'A turf wicket on the school grounds.',
+    category: 'Grounds',
+  },
+  {
+    id: 'houses',
+    src: photos.houseStands,
+    alt: 'Students of Mayoor School filling the stands in house colours',
+    title: 'Houses on Parade',
+    caption: 'Chittorgarh, Ranthambore, Mehrangarh and Kumbhalgarh.',
     category: 'Community',
   },
+  {
+    id: 'stage',
+    src: photos.stage,
+    alt: 'Students performing a costumed production on the school stage',
+    title: 'On the School Stage',
+    caption: 'Music, drama and dance in the school’s halls.',
+    category: 'Community',
+  },
+  {
+    id: 'robotics',
+    src: photos.robotics,
+    alt: 'Students at work with robotics models and laptops in the school laboratory',
+    title: 'The Robotics Laboratory',
+    caption: 'Building and testing in the science and CIE block.',
+    category: 'Learning',
+  },
+  {
+    id: 'art',
+    src: photos.artSchool,
+    alt: 'Framed student artwork on the walls of the Kotah Art School',
+    title: 'The Kotah Art School',
+    caption: 'Studio space for the visual arts.',
+    category: 'Learning',
+  },
+  {
+    id: 'equestrian',
+    src: photos.equestrian,
+    alt: 'Two young riders on horseback at Mayoor School',
+    title: 'Riding',
+    caption: 'Riders on the school grounds.',
+    category: 'Grounds',
+  },
+  {
+    id: 'gymnastics',
+    src: photos.gymnastics,
+    alt: 'Students forming a human pyramid on the field at Mayoor School',
+    title: 'Physical Training',
+    caption: 'A display on the field, after the last bell.',
+    category: 'Grounds',
+  },
+  {
+    id: 'flags',
+    src: photos.flagCeremony,
+    alt: 'Mayoor School students marching onto the field with house flags',
+    title: 'House Flags',
+    caption: 'The houses march onto the field.',
+    category: 'Community',
+  },
+  {
+    id: 'brass',
+    src: photos.brassArt,
+    alt: 'A brass sculpture of musicians and dancers at Mayoor School',
+    title: 'The Arts on Campus',
+    caption: 'Brass sculpture of musicians and dancers.',
+    category: 'Learning',
+  },
 ];
-
-export const campusImages = {
-  hero: '/images/mayoor/hero/mayoor-campus-main.webp',
-  building: '/images/mayoor/campus/mayoor-campus-building.jpg',
-  grounds: '/images/mayoor/infrastructure/mayoor-campus-infrastructure.jpg',
-};

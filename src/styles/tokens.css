@@ -1,33 +1,40 @@
 /* =========================================================
    MAYOOR SCHOOL — DESIGN TOKENS
-   A quiet, editorial palette: forest, emerald, antique gold.
+   Deep emerald, warm ivory, muted terracotta.
    Type: Newsreader (editorial serif) + Instrument Sans (UI).
    ========================================================= */
 
 :root {
-  /* Colour */
-  --forest: #10271f;
-  --forest-deep: #0b1b16;
-  --emerald: #183d30;
-  --emerald-soft: #1f4c3c;
-  --gold: #c5a46d;
-  /* A darker gold for small text on ivory, where #c5a46d would fail contrast. */
-  --gold-deep: #7a5f33;
-  --gold-bright: #dcc399;
-  --gold-dim: rgba(197, 164, 109, 0.42);
-  --gold-faint: rgba(197, 164, 109, 0.18);
-  --ivory: #f5f1e8;
-  --ivory-warm: #efe9db;
-  --ivory-deep: #e6dfcd;
-  --charcoal: #101713;
-  --ink: #17201b;
-  --ink-soft: #3c4841;
-  --ink-muted: #5f6a62;
-  --offwhite: #f7f4ec;
-  --offwhite-dim: rgba(247, 244, 236, 0.68);
-  --offwhite-faint: rgba(247, 244, 236, 0.36);
-  --line-light: rgba(16, 39, 31, 0.14);
-  --line-dark: rgba(247, 244, 236, 0.16);
+  /* Colour — the three-colour identity */
+  --forest: #123b32;
+  --forest-deep: #0c2a23;
+  --emerald: #17493c;
+  --emerald-soft: #1c5344;
+
+  /* Terracotta. Named --gold for the older sheets; the value is the accent. */
+  --gold: #c56a45;
+  /* Darker terracotta for small text on ivory (contrast-safe). */
+  --gold-deep: #94452a;
+  /* Light terracotta for small text on emerald (contrast-safe). */
+  --gold-bright: #e8a184;
+  --gold-dim: rgba(197, 106, 69, 0.45);
+  --gold-faint: rgba(197, 106, 69, 0.2);
+
+  /* Fill terracotta, dark enough for ivory text at button size. */
+  --terra-ink: #a34c29;
+
+  --ivory: #f5f0e6;
+  --ivory-warm: #ede4d3;
+  --ivory-deep: #e3d6c0;
+  --charcoal: #0d211b;
+  --ink: #17211c;
+  --ink-soft: #3b4741;
+  --ink-muted: #5d685f;
+  --offwhite: #f7f2e8;
+  --offwhite-dim: rgba(247, 242, 232, 0.7);
+  --offwhite-faint: rgba(247, 242, 232, 0.38);
+  --line-light: rgba(18, 59, 50, 0.15);
+  --line-dark: rgba(247, 242, 232, 0.17);
 
   /* Typography */
   --serif: 'Newsreader', 'Iowan Old Style', 'Palatino Linotype', 'Times New Roman', serif;
